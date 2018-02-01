@@ -6,7 +6,7 @@
 
 **Sažetak:**
 - <a href="https://github.com/dinovos/SIS_RPi3_Tor/wiki/Anonimno-pretra%C5%BEivanje">Anonimno pretraživanje (TOR)</a>
-- WiFi TOR router na Raspberry Pi 3
+- <a href="https://github.com/dinovos/SIS_RPi3_Tor/wiki/WiFi-Tor-Router-RPi-3">WiFi TOR router na Raspberry Pi 3</a>
 - Analiza mrežnog prometa
 - Ograničenja i slabosti
 - Problemi i rješavanje curenja podataka

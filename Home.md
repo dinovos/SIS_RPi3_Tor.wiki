@@ -1,5 +1,7 @@
 # TOR router Raspberry Pi 3
 
+<p align="center"> <b>Dino Novosel, Hrvoje Ćosić</b> </p>
+
 ![](https://raw.githubusercontent.com/dinovos/SIS_RPi3_Tor/master/assets/front.png)
 
 <hr>
@@ -12,5 +14,5 @@
 - <a href="https://github.com/dinovos/SIS_RPi3_Tor/wiki/5.-Problemi-i-rje%C5%A1avanje-curenja-podataka">Problemi i rješavanje curenja podataka</a>
 
 
-<p align="center"> <b>Dino Novosel, Hrvoje Ćosić</b> </p>
+
 

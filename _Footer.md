@@ -1,1 +1,1 @@
-Novosel, Ćosić
+Sigurnost informacijskih sustava - Novosel, Ćosić

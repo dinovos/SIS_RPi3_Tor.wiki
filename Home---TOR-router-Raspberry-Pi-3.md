@@ -1,8 +1,9 @@
+# TOR router Raspberry Pi 3
 
 ![](https://raw.githubusercontent.com/dinovos/SIS_RPi3_Tor/master/assets/front.png)
 
-## Dino Novosel
-## Hrvoje Ćosić
+**Dino Novosel**
+**Hrvoje Ćosić**
 
 Sažetak: 
 - Anonimno pretraživanje (TOR)

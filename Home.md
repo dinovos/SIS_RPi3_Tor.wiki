@@ -5,7 +5,7 @@
 <hr>
 
 **Sažetak:**
-- Anonimno pretraživanje (TOR)
+- <a href="https://github.com/dinovos/SIS_RPi3_Tor/wiki/Anonimno-pretra%C5%BEivanje">Anonimno pretraživanje (TOR)</a>
 - WiFi TOR router na Raspberry Pi 3
 - Analiza mrežnog prometa
 - Ograničenja i slabosti
